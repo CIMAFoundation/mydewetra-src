@@ -1,1 +1,1 @@
-Public source publish for refs/tags/v1.3.7
+Public source publish for refs/tags/v1.3.8
